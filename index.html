@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6C151E">
+<title>Happy Birthday, Khushi ♡</title>
+<style>
+:root{
+  --bordo:#6C151E;
+  --bordo-dark:#460B11;
+  --green:#0F3D3A;
+  --green-dark:#092725;
+  --cream:#F5DABF;
+  --cream-light:#FDF4EB;
+  --cream-soft:#EED0B3;
+  --gold:#D8B77A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--green-dark);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button,input{font:inherit}
+
+/* HERO - BORDO */
+.hero{
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:28px 20px;
+  position:relative;
+  overflow:hidden;
+  background:radial-gradient(circle at 20% 20%,#8A1E2A 0,transparent 42%),
+             radial-gradient(circle at 85% 80%,rgba(15,61,58,0.45) 0,transparent 48%),
+             linear-gradient(145deg,var(--bordo-dark),var(--bordo) 58%,var(--bordo-dark));
+  color:var(--cream-light);
+}
+.hero:before,.hero:after{content:"✦";position:absolute;color:var(--gold);opacity:.7;font-size:24px}
+.hero:before{top:12%;left:12%}
+.hero:after{right:13%;bottom:17%}
+.hero-inner{max-width:760px;position:relative;z-index:1}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--cream)}
+.hero h1{font-size:clamp(48px,11vw,92px);line-height:.98;font-weight:400;margin:22px 0 16px;color:var(--cream-light)}
+.hero h1 em{color:var(--cream);font-weight:400}
+.hero p{font-size:18px;line-height:1.7;color:var(--cream);max-width:540px;margin:0 auto 30px;opacity:.95}
+.pill{display:inline-block;border:1px solid var(--cream);color:var(--cream-light);border-radius:99px;padding:13px 24px;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:.25s;background:rgba(15,61,58,0.28)}
+.pill:hover{background:var(--cream);color:var(--bordo)}
+.scroll{display:block;margin-top:48px;color:var(--cream);font:10px Arial,sans-serif;letter-spacing:.2em;opacity:.85}
+
+/* SHARED SECTIONS */
+section{padding:84px 20px}
+.wrap{width:min(900px,100%);margin:auto}
+.kicker{text-transform:uppercase;letter-spacing:.22em;font:10px Arial,sans-serif;color:var(--bordo);text-align:center;font-weight:700}
+.section-title{text-align:center;font-size:clamp(34px,7vw,54px);font-weight:400;margin:12px 0 18px;color:var(--bordo)}
+.intro{text-align:center;max-width:620px;margin:0 auto;color:var(--green);font-size:16px;line-height:1.8}
+
+/* LETTER SECTION - CREAM & DEEP GREEN */
+.letter-section{background:var(--cream)}
+.letter{max-width:700px;margin:36px auto 0;padding:clamp(25px,6vw,54px);background:var(--cream-light);box-shadow:0 18px 55px rgba(108,21,30,0.12);position:relative;border:1px solid rgba(108,21,30,0.22);border-radius:8px}
+.letter:before{content:"♡";position:absolute;top:15px;right:22px;color:var(--bordo);font-size:27px}
+.letter p{font-size:18px;line-height:1.95;margin:0 0 18px;color:var(--green-dark)}
+.sign{font-style:italic;color:var(--bordo);font-size:22px;margin-top:28px}
+
+/* GALLERY SECTION - DEEP GREEN */
+.gallery-section{background:var(--green);color:var(--cream-light)}
+.gallery-section .kicker{color:var(--cream)}
+.gallery-section .section-title{color:var(--cream-light)}
+.gallery-section .intro{color:var(--cream)}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:660px;margin:38px auto 0}
+.photo{aspect-ratio:4/5;border:2px solid rgba(245,218,191,0.38);background:var(--green-dark);overflow:hidden;position:relative;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,0.28)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.photo:hover img{transform:scale(1.03)}
+
+/* WISHES SECTION - CREAM & BORDO */
+.wishes{background:var(--cream-soft)}
+.wish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}
+.wish{background:var(--cream-light);padding:26px 20px;text-align:center;min-height:185px;border:1px solid rgba(108,21,30,0.2);border-radius:8px;box-shadow:0 8px 24px rgba(15,61,58,0.06);display:flex;flex-direction:column;justify-content:center}
+.wish b{display:block;color:var(--bordo);font-size:25px;font-weight:400;margin-bottom:12px}
+.wish p{font-size:15px;line-height:1.7;color:var(--green);margin:0}
+
+/* SURPRISE SECTION - BORDO */
+.surprise{text-align:center;background:linear-gradient(160deg,var(--bordo),var(--bordo-dark));color:var(--cream-light)}
+.surprise .kicker{color:var(--cream)}
+.surprise .section-title{color:var(--cream-light)}
+.surprise .intro{color:var(--cream)}
+.reveal-btn{border:1px solid var(--cream);background:var(--green);color:var(--cream-light);padding:15px 28px;border-radius:99px;letter-spacing:.12em;text-transform:uppercase;font:11px Arial,sans-serif;margin-top:28px;cursor:pointer;transition:.25s;box-shadow:0 8px 20px rgba(0,0,0,0.22)}
+.reveal-btn:hover{background:var(--cream);color:var(--bordo)}
+.hidden-message{display:none;max-width:600px;margin:30px auto 0;padding:30px;background:var(--cream-light);color:var(--bordo);font-size:21px;line-height:1.7;animation:rise .6s ease both;border-radius:8px;border:1px solid var(--gold)}
+
+/* FLOATING AUDIO PILL */
+.audio-pill{
+  position:fixed;
+  bottom:18px;
+  right:18px;
+  z-index:20;
+  background:var(--bordo-dark);
+  color:var(--cream-light);
+  border:1px solid var(--gold);
+  border-radius:99px;
+  padding:9px 15px;
+  font:11px Arial,sans-serif;
+  letter-spacing:.06em;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  cursor:pointer;
+  box-shadow:0 8px 24px rgba(0,0,0,0.3);
+  transition:.25s;
+}
+.audio-pill:hover{background:var(--green)}
+
+/* FOOTER - DEEP GREEN DARK */
+footer{text-align:center;padding:34px 20px;background:var(--green-dark);color:var(--cream);font:11px Arial,sans-serif;letter-spacing:.12em;border-top:1px solid rgba(245,218,191,0.18)}
+
+@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(12deg)}}
+.heart{position:fixed;bottom:-30px;z-index:15;pointer-events:none;animation:float 3s ease-in-out infinite, rise 1s ease forwards;color:var(--cream)}
+
+@media(max-width:680px){
+  section{padding:66px 18px}
+  .gallery{gap:12px}
+  .wish-grid{grid-template-columns:1fr}
+  .wish{min-height:0}
+  .letter p{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">A little page, made with a whole lot of love 🧿✨</div>
+    <h1>Happy Birthday,<br><em>Khushi</em> ♡</h1>
+    <p>Today deserves way more than an ordinary wish. So here’s a little corner of the internet, built exclusively to celebrate my favourite human. 🫶</p>
+    <a class="pill" href="#letter">Open your little surprise ✨</a>
+    <span class="scroll">SCROLL SLOWLY · THIS ONE IS ALL YOURS ↓</span>
+  </div>
+</header>
+
+<section class="letter-section" id="letter">
+  <div class="wrap">
+    <div class="kicker">A letter for you 💌</div>
+    <h2 class="section-title">To my favourite person</h2>
+    <p class="intro">Some things hit differently when they’re written down. So for your birthday, I wanted to leave these words right here.</p>
+    <article class="letter">
+      <p>Hey Khushi,</p>
+      <p>Happy Birthday, love. ❤️‍🔥</p>
+      <p>I hope this new chapter of your life brings you the kind of happiness that stays, main-character energy every single day, and a thousand little reasons to smile.</p>
+      <p>Thank you for being you — for the late-night laughs, the chaotic memories, and all the little things that make being with you feel like home. I may not always find the fanciest words, but I hope you never doubt how deeply you mean to me. 🥹</p>
+      <p>Keep glowing, keep dreaming big, and never stop being the wonderful soul you are. Today is all about you, and I hope it feels half as special as you make my world feel.</p>
+      <p>Here’s to more memories, more adventures, more silly moments, and many more birthdays together. 🥂♡</p>
+      <div class="sign">Always yours,<br>Debajit</div>
+    </article>
+  </div>
+</section>
+
+<section class="gallery-section">
+  <div class="wrap">
+    <div class="kicker">Core memories 🧿</div>
+    <h2 class="section-title">Our memories, our story</h2>
+    <p class="intro">Two of my favourite snapshots of us — saved right here forever. 🫶</p>
+    
+    <div class="gallery">
+      <div class="photo">
+        <img src="191887_2.jpg" alt="Our memory one" onerror="this.onerror=null;this.src='191887_2.JPG';">
+      </div>
+      <div class="photo">
+        <img src="175289.jpg" alt="Our memory two" onerror="this.onerror=null;this.src='175289.JPG';">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wishes">
+  <div class="wrap">
+    <div class="kicker">Birthday manifests ✨</div>
+    <h2 class="section-title">A few wishes for your year</h2>
+    <p class="intro">Three non-negotiable wishes, straight from me to you. 🎀</p>
+    <div class="wish-grid">
+      <div class="wish">
+        <b>✧ Happiness</b>
+        <p>May your happiness start with me and end with me. 🤭❤️‍🔥✨</p>
+      </div>
+      <div class="wish">
+        <b>♡ Dreams</b>
+        <p>May every day you dream about me and us getting rich. 💸🥂💍</p>
+      </div>
+      <div class="wish">
+        <b>☼ Peace</b>
+        <p>Peace? How can you think aapko peace milega mere around? 😭💀🫶</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="surprise">
+  <div class="wrap">
+    <div class="kicker">One last thing 🎁</div>
+    <h2 class="section-title">There's a little more...</h2>
+    <p class="intro">I saved one final birthday note just for you. Tap below. ♡</p>
+    <button class="reveal-btn" id="reveal">Open your final surprise ♡</button>
+    <div class="hidden-message" id="hiddenMessage">If I could make one birthday wish myself, it would be this: that you could see yourself through my eyes, even for a second — and realise how ridiculously special you are to me. Happy Birthday, Khushi. I love you endlessly. ❤️‍🔥<br><br>— Debajit</div>
+  </div>
+</section>
+
+<!-- Invisible Autoplay Background Audio -->
+<audio id="bgAudio" src="my-audio.mp3" loop autoplay preload="auto"></audio>
+<button class="audio-pill" id="audioPill" type="button" aria-label="Toggle music">♫ Tap for audio</button>
+
+<footer>MADE WITH LOVE, JUST FOR KHUSHI · 05 DECEMBER 2026 ♡</footer>
+
+<script>
+const bgAudio = document.getElementById('bgAudio');
+const audioPill = document.getElementById('audioPill');
+let isPlaying = false;
+
+function updatePill(playing) {
+  isPlaying = playing;
+  audioPill.textContent = playing ? '❚❚ Playing' : '♫ Tap for audio';
+}
+
+async function tryAutoPlay() {
+  try {
+    await bgAudio.play();
+    updatePill(true);
+    removeUnlockListeners();
+  } catch (err) {
+    updatePill(false);
+  }
+}
+
+function unlockAudio() {
+  if (!isPlaying) {
+    tryAutoPlay();
+  }
+}
+
+function removeUnlockListeners() {
+  ['click', 'touchstart', 'scroll', 'keydown'].forEach(evt => {
+    document.removeEventListener(evt, unlockAudio);
+  });
+}
+
+['click', 'touchstart', 'scroll', 'keydown'].forEach(evt => {
+  document.addEventListener(evt, unlockAudio, { passive: true });
+});
+
+window.addEventListener('DOMContentLoaded', tryAutoPlay);
+
+audioPill.addEventListener('click', (e) => {
+  e.stopPropagation();
+  if (bgAudio.paused) {
+    tryAutoPlay();
+  } else {
+    bgAudio.pause();
+    updatePill(false);
+  }
+});
+
+document.getElementById('reveal').addEventListener('click', () => {
+  const box = document.getElementById('hiddenMessage');
+  box.style.display = 'block';
+  document.getElementById('reveal').textContent = 'A little love, delivered ♡';
+  for (let i = 0; i < 20; i++) {
+    const h = document.createElement('span');
+    h.className = 'heart';
+    h.textContent = ['♡', '♥', '✦', '✨'][i % 4];
+    h.style.left = Math.random() * 100 + 'vw';
+    h.style.fontSize = (15 + Math.random() * 22) + 'px';
+    h.style.animationDelay = (Math.random() * .8) + 's';
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 3800);
+  }
+});
+</script>
+</body>
+</html>
